@@ -34,7 +34,7 @@ A simple web app where a small office can report and track problems.
 After issue #1 is merged:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/helpdesk-lite.git
+git clone https://github.com/NohiTesfaye/helpdesk-lite.git
 cd helpdesk-lite
 npm install
 npm run dev
